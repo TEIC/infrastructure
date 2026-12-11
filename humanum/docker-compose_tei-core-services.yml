@@ -69,7 +69,6 @@ services:
     environment:
       - WATCHTOWER_CLEANUP=true
       - WATCHTOWER_POLL_INTERVAL=1800
-      - WATCHTOWER_CLEANUP=true
       - WATCHTOWER_DISABLE_CONTAINERS=watchtower
 
 volumes:
